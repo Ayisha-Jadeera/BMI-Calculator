@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Body Mass Index (BMI) Calculator</h2>
+    <p>For accurate calculation, we need some basic info about you</p>
+
+    
+    <div class="step">
+      <p>1. What is your sex?</p>
+      <div class="options">
+        <button id="maleBtn">Male</button>
+        <button id="femaleBtn">Female</button>
+      </div>
+    </div>
+
+    
+    <div class="step">
+      <p>2. How old are you?</p>
+      <input type="number" id="age" placeholder="Enter age in years">
+    </div>
+
+    
+    <div class="step">
+      <p>3. How tall are you?</p>
+      <div class="options">
+        <button id="cmBtn" class="active">cm</button>
+        <button id="ftBtn">ft/in</button>
+      </div>
+      <div id="cmInput">
+        <input type="number" id="heightCm" placeholder="Enter height in cm">
+      </div>
+      <div id="ftInput" class="hidden">
+        <input type="number" id="feet" placeholder="Feet"> ft
+        <input type="number" id="inches" placeholder="Inches"> in
+      </div>
+    </div>
+
+    
+    <div class="step">
+      <p>4. How much do you weigh?</p>
+      <div class="options">
+        <button id="kgBtn" class="active">kg</button>
+        <button id="lbBtn">lbs</button>
+      </div>
+      <input type="number" id="weight" placeholder="Enter weight">
+    </div>
+
+    <button class="btn" onclick="calculateBMI()">Calculate your BMI</button>
+
+    <div id="result" class="result"></div>
+
+
+    <div class="progress-container">
+      <div class="progress-section underweight-bar"></div>
+      <div class="progress-section normal-bar"></div>
+      <div class="progress-section overweight-bar"></div>
+      <div class="progress-section obese-bar"></div>
+    </div>
+    <div id="indicator" class="indicator"></div>
+    <div id="indicatorLabel" class="indicator-label"></div>
+
+    <div id="suggestion" class="suggestion"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

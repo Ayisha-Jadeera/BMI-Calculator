@@ -1,0 +1,139 @@
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      max-width: 420px;
+      width: 90%;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+    }
+
+    .step {
+      margin: 20px 0;
+    }
+
+    .step p {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .options {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .options button {
+      flex: 1;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background: #f2f2f2;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .options button.active {
+      background: #4CAF50;
+      color: white;
+      border-color: #4CAF50;
+    }
+
+    input {
+      width: 80%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    .btn {
+      background: linear-gradient(to right, #ff416c, #ff4b2b);
+      color: white;
+      padding: 14px;
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .result {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 10px;
+      border-radius: 8px;
+      display: inline-block;
+    }
+
+    .underweight { background: #cce5ff; color: #004085; }
+    .normal { background: #d4edda; color: #155724; }
+    .overweight { background: #fff3cd; color: #856404; }
+    .obese { background: #f8d7da; color: #721c24; }
+
+    .suggestion {
+      margin-top: 10px;
+      font-size: 15px;
+      color: #555;
+    }
+
+    .hidden { display: none; }
+
+    /* Progress bar */
+    .progress-container {
+      width: 100%;
+      height: 20px;
+      background: #eee;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 20px;
+      display: flex;
+    }
+
+    .progress-section {
+      height: 100%;
+    }
+
+    .underweight-bar { width: 18.5%; background: #cce5ff; }
+    .normal-bar { width: 24.9% - 18.5%; background: #d4edda; flex: 1; }
+    .overweight-bar { width: 5%; background: #fff3cd; flex: 1; }
+    .obese-bar { flex: 1; background: #f8d7da; }
+
+    .indicator {
+      position: relative;
+      top: -28px;
+      height: 0;
+      border-left: 2px solid black;
+    }
+
+    .indicator-label {
+      font-size: 12px;
+      position: relative;
+      top: -18px;
+      white-space: nowrap;
+    }
+
